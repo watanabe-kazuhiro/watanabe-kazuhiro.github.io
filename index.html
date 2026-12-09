@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kazuhiro Watanabe | Homepage</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .publication-item {
+            border-left: 2px solid #e5e7eb;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+        .publication-item::before {
+            content: '';
+            position: absolute;
+            left: -6px;
+            top: 6px;
+            width: 10px;
+            height: 10px;
+            background-color: #6b7280;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <div class="container mx-auto max-w-6xl p-4 sm:p-6 lg:p-8">
+        
+        <!-- Navigation Menu -->
+        <nav class="bg-white shadow-sm rounded-2xl p-4 mb-6 flex flex-wrap justify-center gap-4 sm:gap-8 text-sm sm:text-base font-medium text-gray-600">
+            <a href="index.html" class="text-blue-600 border-b-2 border-blue-600 pb-1">Home</a>
+            <a href="research.html" class="hover:text-blue-600 transition-colors pb-1">Research</a>
+            <a href="publications.html" class="hover:text-blue-600 transition-colors pb-1">Publications</a>
+            <a href="teaching.html" class="hover:text-blue-600 transition-colors pb-1">Teaching</a>
+            <a href="talks.html" class="hover:text-blue-600 transition-colors pb-1">Talks</a>
+            <a href="service.html" class="hover:text-blue-600 transition-colors pb-1">Service</a>
+            <a href="cv-web.html" class="hover:text-blue-600 transition-colors pb-1">CV</a>
+        </nav>
+
+        <div class="flex flex-col lg:flex-row -mx-4">
+
+            <!-- Left Column (Profile) -->
+            <div class="w-full lg:w-1/3 p-4">
+                <div class="bg-white rounded-2xl shadow-lg p-6 sticky top-8">
+                    <div class="flex flex-col items-center">
+                        <!-- Profile Image: Replace the src below with your actual photo URL -->
+                        <img 
+                            class="w-40 h-40 rounded-full object-cover border-4 border-gray-200" 
+                            src="https://researchmap.jp/kazuhiro.watanabe/avatar.jpg" 
+                            alt="Kazuhiro Watanabe"
+                            onerror="this.onerror=null;this.src='https://placehold.co/160x160/e2e8f0/334155?text=KW';">
+                        
+                        <h1 class="text-2xl font-bold mt-4 text-gray-900 text-center">Kazuhiro Watanabe</h1>
+                        <p class="text-gray-600 mt-1 text-center">Associate Professor</p>
+                        <p class="text-gray-600 text-center font-light mt-1">Graduate School of Science,<br>Tohoku University</p>
+                        
+                        <!-- Links -->
+                        <div class="mt-4 flex flex-wrap justify-center gap-2">
+                             <a href="https://researchmap.jp/kazuhiro.watanabe?lang=en" target="_blank" class="text-xs bg-blue-50 text-blue-600 px-3 py-1 rounded-full hover:bg-blue-100">Researchmap</a>
+                             <a href="https://scholar.google.com/citations?user=ka9UrSIAAAAJ&hl=en" target="_blank" class="text-xs bg-blue-50 text-blue-600 px-3 py-1 rounded-full hover:bg-blue-100">Google Scholar</a>
+                             <a href="http://inspirehep.net/author/profile/Kazuhiro.Watanabe.1" target="_blank" class="text-xs bg-blue-50 text-blue-600 px-3 py-1 rounded-full hover:bg-blue-100">INSPIRE-HEP</a>
+                             <a href="https://orcid.org/0000-0002-7258-6966" target="_blank" class="text-xs bg-blue-50 text-blue-600 px-3 py-1 rounded-full hover:bg-blue-100">ORCID</a>
+                        </div>
+
+                        <!-- Contact Info -->
+                        <div class="mt-6 w-full text-center border-t pt-4">
+                            <p class="text-sm text-gray-500 mb-1">Contact</p>
+                            <!-- TODO: Update with your real email -->
+                            <a href="mailto:kazuhiro.watanabe.b8@tohoku.ac.jp" class="text-sm text-blue-600 hover:underline">
+                                kazuhiro.watanabe.b8@tohoku.ac.jp
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column -->
+            <div class="w-full lg:w-2/3 p-4">
+                <div class="bg-white rounded-2xl shadow-lg p-8">
+
+                    <!-- About Me Section -->
+                    <section id="about">
+                        <h2 class="text-2xl font-bold text-gray-900 border-b pb-2">About Me</h2>
+                        <p class="mt-4 text-gray-700 leading-relaxed">
+                            I am an Associate Professor in the Department of Physics, Graduate School of Science, at Tohoku University. My research lies in theoretical particle and nuclear physics at high energies, with a focus on advancing high-precision Quantum Chromodynamics (QCD) and exploring new frontiers in quantum many-body systems.
+                        </p>
+                        <p class="mt-4 text-gray-700 leading-relaxed">
+                            My current work covers hadron and jet production in lepton-hadron scattering for the Electron-Ion Collider (EIC), fully coherent energy loss in cold nuclear matter, and small-<i>x</i> QCD in connection with forward physics experiments at the LHC (FASER). I am also interested in heavy quarkonium production and QCD factorization, 3D hadron tomography, and quantum-simulation and AI/ML-driven approaches to QCD.
+                        </p>
+                    </section>
+
+                    <!-- Research Keywords Section -->
+                    <section id="keywords" class="mt-8">
+                        <h2 class="text-2xl font-bold text-gray-900 border-b pb-2">Research Interests</h2>
+                        <div class="mt-4 flex flex-wrap gap-2">
+                            <span class="bg-indigo-50 text-indigo-700 text-sm font-medium px-3 py-1 rounded-full">High-Precision QCD &amp; Hadron Tomography</span>
+                            <span class="bg-indigo-50 text-indigo-700 text-sm font-medium px-3 py-1 rounded-full">Small-<i>x</i> Physics &amp; Cold Nuclear Matter</span>
+                            <span class="bg-indigo-50 text-indigo-700 text-sm font-medium px-3 py-1 rounded-full">Emergent Hadronization</span>
+                            <span class="bg-indigo-50 text-indigo-700 text-sm font-medium px-3 py-1 rounded-full">Interdisciplinary Collider Physics</span>
+                            <span class="bg-indigo-50 text-indigo-700 text-sm font-medium px-3 py-1 rounded-full">Novel Computational Methods</span>
+                            <span class="bg-indigo-50 text-indigo-700 text-sm font-medium px-3 py-1 rounded-full">Electron-Ion Collider</span>
+                        </div>
+                    </section>
+
+                    <!-- News Section -->
+                    <section id="news" class="mt-8">
+                        <h2 class="text-2xl font-bold text-gray-900 border-b pb-2">News &amp; Updates</h2>
+                        <div class="mt-4 space-y-4">
+                            <div class="flex items-start">
+                                <div class="text-gray-500 font-medium w-32 flex-shrink-0 text-sm">Dec 2026 (upcoming)</div>
+                                <div class="text-gray-700 text-sm">Organizing the workshop &ldquo;Unraveling the Emergence of Hadron Mass through a Multifaceted Approach: From Chiral Symmetry Breaking to Mass Decomposition&rdquo; (Dec 18&ndash;19, Tohoku University, RARiS).</div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="text-gray-500 font-medium w-32 flex-shrink-0 text-sm">Nov 2026</div>
+                                <div class="text-gray-700 text-sm">Posted the Hard Probes 2026 proceedings &ldquo;Inclusive Heavy Quarkonium Production in Lepton-Hadron Scattering in a Joint QCD+QED Factorization Approach&rdquo; (with J.-W. Qiu and J.-Y. Zhang) [<a href="https://arxiv.org/abs/2611.21361" target="_blank" class="text-blue-600 hover:underline">arXiv:2611.21361</a>].</div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="text-gray-500 font-medium w-32 flex-shrink-0 text-sm">Oct 2026</div>
+                                <div class="text-gray-700 text-sm">Organizing the long-term program <strong>New Frontiers in QCD 2026</strong> at YITP, Kyoto University (Oct 12 &ndash; Nov 13, 2026).</div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="text-gray-500 font-medium w-32 flex-shrink-0 text-sm">Aug&ndash;Sep 2026</div>
+                                <div class="text-gray-700 text-sm">Organized the GP-PU School 2026 (Aug 31 &ndash; Sep 1) and the Strangeness Nuclear Physics (SNP) School 2026 (Sep 7&ndash;11) at Tohoku University; co-organized the workshop &ldquo;Origin of Hadron Mass&rdquo; at Hiroshima University (Sep 27&ndash;30).</div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="text-gray-500 font-medium w-32 flex-shrink-0 text-sm">2026</div>
+                                <div class="text-gray-700 text-sm">Joined the <strong>FASER Collaboration</strong>, working on small-<i>x</i> QCD and hadronization for forward particle production and neutrino fluxes.</div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="text-gray-500 font-medium w-32 flex-shrink-0 text-sm">2026</div>
+                                <div class="text-gray-700 text-sm">Paper &ldquo;Single inclusive hadron and jet production in lepton-hadron scattering&rdquo; (with J.-W. Qiu) accepted for publication in PTEP [<a href="https://arxiv.org/abs/2607.07664" target="_blank" class="text-blue-600 hover:underline">arXiv:2607.07664</a>].</div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="text-gray-500 font-medium w-32 flex-shrink-0 text-sm">2026</div>
+                                <div class="text-gray-700 text-sm">Joined the JSPS KAKENHI Grant-in-Aid for Scientific Research (A) project &ldquo;Exploration of Unknown Phenomena in Protons Using Neutrinos Generated by Colliders&rdquo; (PI: H. Otono, Kyushu University) as Co-Investigator (2026&ndash;2030).</div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="text-gray-500 font-medium w-32 flex-shrink-0 text-sm">May 2026</div>
+                                <div class="text-gray-700 text-sm">Published &ldquo;The forward physics facility: Physics opportunities and conceptual design&rdquo; (FPF Working Group) in Nuclear Physics B.</div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="text-gray-500 font-medium w-32 flex-shrink-0 text-sm">Nov 2025</div>
+                                <div class="text-gray-700 text-sm">Published &ldquo;Medium-induced coherent gluon radiation for 2 &rarr; 2 processes with general kinematics&rdquo; in EPJ Web of Conferences.</div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="text-gray-500 font-medium w-32 flex-shrink-0 text-sm">Sep 2025</div>
+                                <div class="text-gray-700 text-sm">Published &ldquo;Factorized QED and QCD contribution to deeply inelastic scattering&rdquo; in Physical Review D.</div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="text-gray-500 font-medium w-32 flex-shrink-0 text-sm">Apr 2025</div>
+                                <div class="text-gray-700 text-sm">Awarded JSPS KAKENHI Grant-in-Aid for Scientific Research (C) for &ldquo;Study of Multidimensional Quantum Structures of Nucleons and Nuclei and Novel Quantum Corrections Dependent on Observables&rdquo; (2025&ndash;2027).</div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="text-gray-500 font-medium w-32 flex-shrink-0 text-sm">Sep 2024</div>
+                                <div class="text-gray-700 text-sm">Started new position as Associate Professor, Graduate School of Science, Tohoku University.</div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Recent Publications -->
+                    <section id="publications" class="mt-8">
+                        <h2 class="text-2xl font-bold text-gray-900 border-b pb-2">Recent Publications</h2>
+                        <div class="mt-6 space-y-8">
+
+                            <div class="publication-item">
+                                <div class="text-sm text-gray-500">Hard Probes 2026 proceedings (Nov 2026)</div>
+                                <h3 class="font-semibold text-gray-800 mt-1">Inclusive Heavy Quarkonium Production in Lepton-Hadron Scattering in a Joint QCD+QED Factorization Approach</h3>
+                                <p class="text-sm text-gray-600 mt-1">J.-W. Qiu, K. Watanabe, J.-Y. Zhang</p>
+                                <p class="text-xs mt-1"><a href="https://arxiv.org/abs/2611.21361" target="_blank" class="text-blue-600 hover:underline">arXiv:2611.21361</a> &middot; <a href="https://inspirehep.net/literature/3230061" target="_blank" class="text-blue-600 hover:underline">INSPIRE</a></p>
+                            </div>
+
+                            <div class="publication-item">
+                                <div class="text-sm text-gray-500">Progress of Theoretical and Experimental Physics (accepted, 2026)</div>
+                                <h3 class="font-semibold text-gray-800 mt-1">Single inclusive hadron and jet production in lepton-hadron scattering</h3>
+                                <p class="text-sm text-gray-600 mt-1">J. W. Qiu, K. Watanabe</p>
+                                <p class="text-xs mt-1"><a href="https://doi.org/10.1093/ptep/ptag170" target="_blank" class="text-blue-600 hover:underline">DOI</a> &middot; <a href="https://arxiv.org/abs/2607.07664" target="_blank" class="text-blue-600 hover:underline">arXiv:2607.07664</a></p>
+                            </div>
+
+                            <div class="publication-item">
+                                <div class="text-sm text-gray-500">Nuclear Physics B 1026, 117398 (2026)</div>
+                                <h3 class="font-semibold text-gray-800 mt-1">The forward physics facility: Physics opportunities and conceptual design</h3>
+                                <p class="text-sm text-gray-600 mt-1">L. A. Anchordoqui, et al. [FPF Working Group]</p>
+                                <p class="text-xs mt-1"><a href="https://doi.org/10.1016/j.nuclphysb.2026.117398" target="_blank" class="text-blue-600 hover:underline">DOI</a></p>
+                            </div>
+
+                            <div class="publication-item">
+                                <div class="text-sm text-gray-500">EPJ Web of Conferences 339, 04010 (Nov 2025)</div>
+                                <h3 class="font-semibold text-gray-800 mt-1">Medium-induced coherent gluon radiation for 2 &rarr; 2 processes with general kinematics</h3>
+                                <p class="text-sm text-gray-600 mt-1">G. Jackson, S. Peign&eacute;, K. Watanabe</p>
+                                <p class="text-xs mt-1"><a href="https://doi.org/10.1051/epjconf/202533904010" target="_blank" class="text-blue-600 hover:underline">DOI</a> &middot; <a href="https://arxiv.org/abs/2504.16647" target="_blank" class="text-blue-600 hover:underline">arXiv:2504.16647</a></p>
+                            </div>
+
+                            <div class="publication-item">
+                                <div class="text-sm text-gray-500">Physical Review D 112(5), 056007 (Sep 2025)</div>
+                                <h3 class="font-semibold text-gray-800 mt-1">Factorized QED and QCD contribution to deeply inelastic scattering</h3>
+                                <p class="text-sm text-gray-600 mt-1">J. Cammarota, J.-W. Qiu, K. Watanabe, J.-Y. Zhang</p>
+                                <p class="text-xs mt-1"><a href="https://doi.org/10.1103/2d8y-ljwx" target="_blank" class="text-blue-600 hover:underline">DOI</a> &middot; <a href="https://arxiv.org/abs/2505.23487" target="_blank" class="text-blue-600 hover:underline">arXiv:2505.23487</a></p>
+                            </div>
+
+                        </div>
+                        <div class="mt-6 text-center">
+                            <a href="publications.html" class="inline-block px-6 py-2 border border-gray-300 rounded-full text-sm font-medium text-gray-700 hover:bg-gray-50 transition-colors mr-2">
+                                Full Publication List
+                            </a>
+                            <a href="https://scholar.google.com/citations?user=ka9UrSIAAAAJ&hl=en" class="inline-block px-6 py-2 border border-gray-300 rounded-full text-sm font-medium text-gray-700 hover:bg-gray-50 transition-colors">
+                                Google Scholar
+                            </a>
+                        </div>
+                    </section>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>

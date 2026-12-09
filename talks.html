@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Talks | Kazuhiro Watanabe</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .talk-item {
+            position: relative;
+            padding-left: 1.5rem;
+            margin-bottom: 1.5rem;
+            border-left: 2px solid #e5e7eb;
+        }
+        .talk-item::before {
+            content: '';
+            position: absolute;
+            left: -6px;
+            top: 8px;
+            width: 10px;
+            height: 10px;
+            background-color: #8b5cf6; /* Purple indicator for talks */
+            border-radius: 50%;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <div class="container mx-auto max-w-6xl p-4 sm:p-6 lg:p-8">
+        
+        <!-- Navigation Menu -->
+        <nav class="bg-white shadow-sm rounded-2xl p-4 mb-6 flex flex-wrap justify-center gap-4 sm:gap-8 text-sm sm:text-base font-medium text-gray-600">
+            <a href="index.html" class="hover:text-blue-600 transition-colors pb-1">Home</a>
+            <a href="research.html" class="hover:text-blue-600 transition-colors pb-1">Research</a>
+            <a href="publications.html" class="hover:text-blue-600 transition-colors pb-1">Publications</a>
+            <a href="teaching.html" class="hover:text-blue-600 transition-colors pb-1">Teaching</a>
+            <a href="talks.html" class="text-blue-600 border-b-2 border-blue-600 pb-1">Talks</a>
+            <a href="service.html" class="hover:text-blue-600 transition-colors pb-1">Service</a>
+            <a href="cv-web.html" class="hover:text-blue-600 transition-colors pb-1">CV</a>
+        </nav>
+
+        <div class="flex flex-col lg:flex-row -mx-4">
+
+            <!-- Left Column (Profile - Same as index.html) -->
+            <div class="w-full lg:w-1/3 p-4">
+                <div class="bg-white rounded-2xl shadow-lg p-6 sticky top-8">
+                    <div class="flex flex-col items-center">
+                        <img 
+                            class="w-40 h-40 rounded-full object-cover border-4 border-gray-200" 
+                            src="https://researchmap.jp/kazuhiro.watanabe/avatar.jpg" 
+                            alt="Kazuhiro Watanabe"
+                            onerror="this.onerror=null;this.src='https://placehold.co/160x160/e2e8f0/334155?text=KW';">
+                        
+                        <h1 class="text-2xl font-bold mt-4 text-gray-900 text-center">Kazuhiro Watanabe</h1>
+                        <p class="text-gray-600 mt-1 text-center">Associate Professor</p>
+                        <p class="text-gray-600 text-center font-light mt-1">Graduate School of Science,<br>Tohoku University</p>
+                        
+                        <div class="mt-4 flex flex-wrap justify-center gap-2">
+                             <a href="https://researchmap.jp/kazuhiro.watanabe?lang=en" target="_blank" class="text-xs bg-blue-50 text-blue-600 px-3 py-1 rounded-full hover:bg-blue-100">Researchmap</a>
+                             <a href="https://scholar.google.com/citations?user=ka9UrSIAAAAJ&hl=en" target="_blank" class="text-xs bg-blue-50 text-blue-600 px-3 py-1 rounded-full hover:bg-blue-100">Google Scholar</a>
+                             <a href="http://inspirehep.net/author/profile/Kazuhiro.Watanabe.1" target="_blank" class="text-xs bg-blue-50 text-blue-600 px-3 py-1 rounded-full hover:bg-blue-100">INSPIRE-HEP</a>
+                             <a href="https://orcid.org/0000-0002-7258-6966" target="_blank" class="text-xs bg-blue-50 text-blue-600 px-3 py-1 rounded-full hover:bg-blue-100">ORCID</a>
+                        </div>
+
+                        <div class="mt-6 w-full text-center border-t pt-4">
+                            <p class="text-sm text-gray-500 mb-1">Contact</p>
+                            <a href="mailto:kazuhiro.watanabe.b8@tohoku.ac.jp" class="text-sm text-blue-600 hover:underline">
+                                kazuhiro.watanabe.b8@tohoku.ac.jp
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Column -->
+            <div class="w-full lg:w-2/3 p-4">
+                <div class="bg-white rounded-2xl shadow-lg p-8">
+
+                    <h1 class="text-3xl font-bold text-gray-900 border-b pb-4 mb-4">Talks &amp; Presentations</h1>
+                    <p class="text-gray-600 mb-8">
+                        A selection of recent talks (2025&ndash;2026), all delivered as the presenting author. For the full list of over 100 presentations, please refer to my <a href="cv.pdf" target="_blank" class="text-blue-600 hover:underline">Curriculum Vitae</a>.
+                    </p>
+
+                    <section class="mb-10">
+                        <div class="flex items-center gap-2 mb-6 border-b border-gray-100 pb-2">
+                            <svg class="w-6 h-6 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5.882V19.24a1.76 1.76 0 01-3.417.592l-2.147-6.15M18 13a3 3 0 100-6M5.436 13.683A4.001 4.001 0 017 6h1.832c4.1 0 7.625-1.234 9.168-3v14c-1.543-1.766-5.067-3-9.168-3H7a3.988 3.988 0 01-1.564-.317z"></path></svg>
+                            <h2 class="text-2xl font-bold text-gray-800">Invited Oral Talks</h2>
+                        </div>
+
+                        <div class="space-y-2">
+                            <div class="talk-item">
+                                <p class="text-sm font-medium text-purple-600 mb-1">Aug 6, 2026</p>
+                                <h3 class="font-semibold text-lg text-gray-900 leading-tight">Physics Opportunities for Inclusive Hadron Production at J-PARC</h3>
+                                <p class="text-gray-700 mt-1 text-sm">Workshop on New Frontiers in Hadron Physics at J-PARC &pi;20 and K10, RCNP Osaka, Japan</p>
+                            </div>
+
+                            <div class="talk-item">
+                                <p class="text-sm font-medium text-purple-600 mb-1">Jun 11, 2026</p>
+                                <h3 class="font-semibold text-lg text-gray-900 leading-tight">The Interplay of Inclusive Hadrons and Jets at the EIC</h3>
+                                <p class="text-gray-700 mt-1 text-sm">The 5th EIC-Asia Workshop, The University of Tokyo, Japan</p>
+                            </div>
+
+                            <div class="talk-item">
+                                <p class="text-sm font-medium text-purple-600 mb-1">Apr 4, 2026</p>
+                                <h3 class="font-semibold text-lg text-gray-900 leading-tight">Toward Advancing Hadron Tomography and Saturation Physics</h3>
+                                <p class="text-gray-700 mt-1 text-sm">Kickoff Meeting of the International Leading Research: Origins of Matter Explored through Femtoscale Quantum Many-Body Systems, The University of Tokyo, Japan</p>
+                            </div>
+
+                            <div class="talk-item">
+                                <p class="text-sm font-medium text-purple-600 mb-1">Mar 23, 2026</p>
+                                <h3 class="font-semibold text-lg text-gray-900 leading-tight">Frontiers of Particle and Nuclear Physics Explored at EIC: Unraveling the Mysteries of the Quark-Gluon Many-Body System Woven by QCD</h3>
+                                <p class="text-gray-700 mt-1 text-sm">PTEP Friendship Meeting</p>
+                            </div>
+
+                            <div class="talk-item">
+                                <p class="text-sm font-medium text-purple-600 mb-1">Feb 24, 2026</p>
+                                <h3 class="font-semibold text-lg text-gray-900 leading-tight">Nuclear Effects and Inclusive Hadron Production at the EIC</h3>
+                                <p class="text-gray-700 mt-1 text-sm">Short-Range Correlations and the Hierarchy of Quantum Many-Body Systems: Connecting EIC, RIBF, and J-PARC, RIKEN, Japan</p>
+                            </div>
+
+                            <div class="talk-item">
+                                <p class="text-sm font-medium text-purple-600 mb-1">Feb 2026</p>
+                                <h3 class="font-semibold text-lg text-gray-900 leading-tight">Small-<i>x</i> physics</h3>
+                                <p class="text-gray-700 mt-1 text-sm">EIC-QCD school: Advanced level, Niigata, Japan</p>
+                            </div>
+
+                            <div class="talk-item">
+                                <p class="text-sm font-medium text-purple-600 mb-1">Dec 23, 2025</p>
+                                <h3 class="font-semibold text-lg text-gray-900 leading-tight">An Overview of Parton Energy Loss in Cold Nuclear Matter</h3>
+                                <p class="text-gray-700 mt-1 text-sm">The 45th Heavy Ion Pub, Hiroshima University, Japan</p>
+                            </div>
+
+                            <div class="talk-item">
+                                <p class="text-sm font-medium text-purple-600 mb-1">Dec 1&ndash;5, 2025</p>
+                                <h3 class="font-semibold text-lg text-gray-900 leading-tight">EIC Theory</h3>
+                                <p class="text-gray-700 mt-1 text-sm">Strangeness Nuclear Physics (SNP) School 2025, Osaka, Japan</p>
+                            </div>
+
+                            <div class="talk-item">
+                                <p class="text-sm font-medium text-purple-600 mb-1">Nov 19, 2025</p>
+                                <h3 class="font-semibold text-lg text-gray-900 leading-tight">Round Table: Resummation techniques at large <i>p</i><sub>T</sub> and low-<i>x</i> hadroproduction</h3>
+                                <p class="text-gray-700 mt-1 text-sm">The 17th Quarkonium Working Group Workshop, CERN</p>
+                            </div>
+
+                            <div class="talk-item">
+                                <p class="text-sm font-medium text-purple-600 mb-1">Nov 19, 2025</p>
+                                <h3 class="font-semibold text-lg text-gray-900 leading-tight">Hadronic heavy quarkonium production in QCD factorization approach</h3>
+                                <p class="text-gray-700 mt-1 text-sm">The 17th Quarkonium Working Group Workshop, CERN</p>
+                            </div>
+
+                            <div class="talk-item">
+                                <p class="text-sm font-medium text-purple-600 mb-1">Sep 21&ndash;26, 2025</p>
+                                <h3 class="font-semibold text-lg text-gray-900 leading-tight">TMD Theory</h3>
+                                <p class="text-gray-700 mt-1 text-sm">26th International Symposium on Spin Physics (SPIN2025), Qingdao, China</p>
+                            </div>
+
+                            <div class="talk-item">
+                                <p class="text-sm font-medium text-purple-600 mb-1">Sep 12, 2025</p>
+                                <h3 class="font-semibold text-lg text-gray-900 leading-tight">How can future experiments at EIC and LHC help resolve open questions in UPC physics? How does the UPC help with the EIC program?</h3>
+                                <p class="text-gray-700 mt-1 text-sm">Initial Stages 2025, Taipei, Taiwan</p>
+                            </div>
+
+                            <div class="talk-item">
+                                <p class="text-sm font-medium text-purple-600 mb-1">Aug 4&ndash;5, 2025</p>
+                                <h3 class="font-semibold text-lg text-gray-900 leading-tight">Practical calculation of QCD processes</h3>
+                                <p class="text-gray-700 mt-1 text-sm">EIC-QCD school: Introduction, Tokyo, Japan</p>
+                            </div>
+
+                            <div class="talk-item">
+                                <p class="text-sm font-medium text-purple-600 mb-1">May 9, 2025</p>
+                                <h3 class="font-semibold text-lg text-gray-900 leading-tight">Introduction to EIC physics</h3>
+                                <p class="text-gray-700 mt-1 text-sm">SCRIT + ULQ2 Meeting, Tohoku University, Japan</p>
+                            </div>
+
+                            <div class="talk-item">
+                                <p class="text-sm font-medium text-purple-600 mb-1">Feb 27 &ndash; Mar 1, 2025</p>
+                                <h3 class="font-semibold text-lg text-gray-900 leading-tight">Theory overview of forward physics at the LHC and EIC</h3>
+                                <p class="text-gray-700 mt-1 text-sm">Go-Forward 2025, Nagasaki, Japan</p>
+                            </div>
+
+                        </div>
+
+                    </section>
+
+                    <section class="mb-10">
+                        <div class="flex items-center gap-2 mb-6 border-b border-gray-100 pb-2">
+                            <svg class="w-6 h-6 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9.5a2.5 2.5 0 00-2.5-2.5H14"></path></svg>
+                            <h2 class="text-2xl font-bold text-gray-800">Colloquium and Seminar Talks</h2>
+                        </div>
+
+                        <div class="space-y-2">
+                            <div class="talk-item">
+                                <p class="text-sm font-medium text-purple-600 mb-1">May 15, 2026</p>
+                                <h3 class="font-semibold text-lg text-gray-900 leading-tight">QCD Dynamics and Hadron Structure at the Electron-Ion Collider</h3>
+                                <p class="text-gray-700 mt-1 text-sm">Chiba University, Japan</p>
+                            </div>
+
+                            <div class="talk-item">
+                                <p class="text-sm font-medium text-purple-600 mb-1">Jul 18, 2025</p>
+                                <h3 class="font-semibold text-lg text-gray-900 leading-tight">Small-<i>x</i> physics with FASER/FPF</h3>
+                                <p class="text-gray-700 mt-1 text-sm">Tsinghua University, China</p>
+                            </div>
+
+                            <div class="talk-item">
+                                <p class="text-sm font-medium text-purple-600 mb-1">Jun 25, 2025</p>
+                                <h3 class="font-semibold text-lg text-gray-900 leading-tight">Nuclear suppression of hadron production from fully coherent energy loss</h3>
+                                <p class="text-gray-700 mt-1 text-sm">Theory Seminar, Jefferson Lab, USA</p>
+                            </div>
+
+                            <div class="talk-item">
+                                <p class="text-sm font-medium text-purple-600 mb-1">Jun 12, 2025</p>
+                                <h3 class="font-semibold text-lg text-gray-900 leading-tight">Single inclusive hadron and jet production of high <i>p</i><sub>T</sub> in lepton-hadron collisions</h3>
+                                <p class="text-gray-700 mt-1 text-sm">RBRC Seminar, BNL, USA</p>
+                            </div>
+
+                        </div>
+
+                    </section>
+
+                    <section class="mb-10">
+                        <div class="flex items-center gap-2 mb-6 border-b border-gray-100 pb-2">
+                            <svg class="w-6 h-6 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                            <h2 class="text-2xl font-bold text-gray-800">Contributed Talks</h2>
+                        </div>
+
+                        <div class="space-y-2">
+                            <div class="talk-item">
+                                <p class="text-sm font-medium text-purple-600 mb-1">Mar 23, 2026</p>
+                                <h3 class="font-semibold text-lg text-gray-900 leading-tight">Theoretical description and challenges of forward particle production in the FASER experiment</h3>
+                                <p class="text-gray-700 mt-1 text-sm">JPS spring meeting</p>
+                            </div>
+
+                            <div class="talk-item">
+                                <p class="text-sm font-medium text-purple-600 mb-1">Sep 2025</p>
+                                <h3 class="font-semibold text-lg text-gray-900 leading-tight">Inclusive lepton production and QED radiative corrections in lepton-hadron DIS</h3>
+                                <p class="text-gray-700 mt-1 text-sm">JPS annual meeting, Hiroshima University, Japan</p>
+                            </div>
+
+                            <div class="talk-item">
+                                <p class="text-sm font-medium text-purple-600 mb-1">Mar 19, 2025</p>
+                                <h3 class="font-semibold text-lg text-gray-900 leading-tight">Inclusive hadron and jet production in lepton-hadron scatterings at EIC</h3>
+                                <p class="text-gray-700 mt-1 text-sm">JPS spring meeting, online, Japan</p>
+                            </div>
+
+                        </div>
+
+                    </section>
+
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
